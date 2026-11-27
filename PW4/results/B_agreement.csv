@@ -1,0 +1,4 @@
+version,agreement
+K-Means on scaled data,0.966
+K-Means on raw data,0.702
+K-Means on PC1-PC2,0.966
