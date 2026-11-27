@@ -1,0 +1,4 @@
+seismogram_A.csv: R = 306.1 km, M = 6.66, origin time = 59.0 s
+seismogram_B.csv: R = 156.1 km, M = 5.36, origin time = 59.1 s
+Closer earthquake: seismogram_B.csv
+Stronger earthquake: seismogram_A.csv
